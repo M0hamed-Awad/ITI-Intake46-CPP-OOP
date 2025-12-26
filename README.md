@@ -1,4 +1,4 @@
-# 🚀 C++ Programming & OOP | ITI Intake 46
+# 🚀 C++ Programming & OOP | ITI
 
 This repository contains my comprehensive journey through the **C++ Fundamentals and Object-Oriented Programming** track at the **Information Technology Institute (ITI)**, Mobile App Cross-Platform Track (9-Month Program).  
 It covers everything from basic syntax to advanced memory management.
